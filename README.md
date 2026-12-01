@@ -2,8 +2,7 @@
 
 ---
 # Current Project
-![SalesForce Project](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/salesforce/salesforce-original.svg)
-
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/salesforce/salesforce-original.svg" widht=50px height=50px />
 
 [![GitHub stats](https://github-stats-extended.vercel.app/api?username=JoseESCast)](https://github.com/stats-organization/github-stats-extended)
 
